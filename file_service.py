@@ -1,4 +1,4 @@
-"""Read, encrypt, decrypt, and save files using the existing crypto_core.py.
+"""Reads, encrypts, decrypts, and saves files using the existing encryptioncore.py.
 
 The encrypted package includes the cipher ID and any required nonce/header,
 but NOT the secret key. Keep the key file somewhere safe and separate.
@@ -10,7 +10,7 @@ reasonably sized course-project files rather than very large files.
 import os
 from pathlib import Path
 
-from crypto_core import CIPHER_AESGCM, encrypt, decrypt
+from encryptioncore import CIPHER_AESGCM, encrypt, decrypt
 
 
 def _write_new_file(path: Path, data: bytes) -> Path:
