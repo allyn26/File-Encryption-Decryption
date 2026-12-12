@@ -1,11 +1,3 @@
-"""Reads, encrypts, decrypts, and saves files using the existing encryptioncore.py.
-
-The encrypted package includes the cipher ID and any required nonce/header,
-but NOT the secret key. Keep the key file somewhere safe and separate.
-
-This version reads a complete file into memory, so it is intended for
-reasonably sized course-project files rather than very large files.
-"""
 
 import os
 from pathlib import Path
